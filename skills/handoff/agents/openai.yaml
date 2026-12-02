@@ -1,0 +1,6 @@
+interface:
+  display_name: "Pathfinder Handoff"
+  short_description: "Resume from an approved Markdown handoff"
+  default_prompt: "Use $handoff with this approved Pathfinder Markdown handoff to summarize the project state and open work."
+policy:
+  allow_implicit_invocation: false
