@@ -1,0 +1,15 @@
+{
+  "name": "pathfinder-context-organizer",
+  "version": "0.1.0",
+  "description": "Resume work from one user-approved Pathfinder Markdown handoff.",
+  "author": {
+    "name": "TaylanPekbilek"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Pathfinder Context Organizer",
+    "shortDescription": "Resume from an approved Markdown handoff",
+    "category": "Productivity"
+  }
+}
